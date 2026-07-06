@@ -1,0 +1,43 @@
+# 复制为 config.yaml 并按环境修改
+
+log_query:
+  # file | http
+  adapter: file
+  file_path: examples/sample_logs.json
+  http:
+    base_url: https://your-log-platform.example.com/api/v1/events
+    api_key: YOUR_API_KEY
+    timeout_sec: 30
+
+bug_filer:
+  # mock | yunxiao
+  adapter: mock
+  yunxiao:
+    base_url: https://devops.aliyun.com
+    organization_id: YOUR_ORG_ID
+    project_id: YOUR_PROJECT_ID
+    token: YOUR_TOKEN
+
+android:
+  appium_server: http://127.0.0.1:4723
+  app_package: com.example.app
+  app_activity: com.example.app.MainActivity
+  adb_path: adb
+
+ios:
+  appium_server: http://127.0.0.1:4723
+  bundle_id: com.example.app
+  udid: auto
+
+verification:
+  # 查询时间窗：动作触发前/后各多少秒
+  time_window_before_sec: 2
+  time_window_after_sec: 10
+  default_expected_count: 1
+
+workbook:
+  result_columns:
+    android: 安卓测试结果
+    ios: iOS测试结果
+    json: 黏贴json
+    bug_id: Bug单号

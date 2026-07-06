@@ -1,0 +1,19 @@
+[project]
+name = "tracking-verify-automation"
+version = "1.0.0"
+description = "埋点验收自动化：CSV 整理、Android/iOS 真机验证、日志判定、结果回写与缺陷提单"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openpyxl>=3.1.0",
+    "PyYAML>=6.0",
+    "requests>=2.31.0",
+    "Appium-Python-Client>=4.0.0",
+]
+
+[project.scripts]
+tracking-prepare = "tracking_common.cli:prepare_cmd"
+tracking-verify = "tracking_common.cli:verify_cmd"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

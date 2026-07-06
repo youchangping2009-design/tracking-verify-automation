@@ -1,0 +1,58 @@
+[
+  {
+    "event_name": "goods_card_expose",
+    "timestamp": 1751772000,
+    "device_id": "android-demo-001",
+    "app_version": "3.2.1",
+    "properties": {
+      "page_name": "首页",
+      "block_name": "推荐流",
+      "element_name": "商品卡片",
+      "content_type": "goods"
+    }
+  },
+  {
+    "event_name": "goods_card_click",
+    "timestamp": 1751772003,
+    "device_id": "android-demo-001",
+    "app_version": "3.2.1",
+    "properties": {
+      "page_name": "首页",
+      "block_name": "推荐流",
+      "element_name": "商品卡片",
+      "from_nav": "home"
+    }
+  },
+  {
+    "event_name": "goods_card_click",
+    "timestamp": 1751772005.2,
+    "device_id": "android-demo-001",
+    "app_version": "3.2.1",
+    "properties": {
+      "page_name": "首页",
+      "block_name": "推荐流",
+      "element_name": "商品卡片",
+      "from_nav": "home"
+    }
+  },
+  {
+    "event_name": "buy_now_click",
+    "timestamp": 1751772010,
+    "device_id": "ios-demo-001",
+    "app_version": "3.2.1",
+    "properties": {
+      "page_name": "商品详情",
+      "element_name": "立即购买按钮"
+    }
+  },
+  {
+    "event_name": "filter_price_click",
+    "timestamp": 1751772020,
+    "device_id": "android-demo-001",
+    "app_version": "3.2.1",
+    "properties": {
+      "page_name": "搜索结果页",
+      "block_name": "筛选区"
+    }
+  }
+]

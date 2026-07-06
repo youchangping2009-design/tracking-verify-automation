@@ -1,0 +1,5 @@
+埋点编号,页面名称,区块名称,元素名称,事件名,重要描述,版本开发需求记录
+T001,首页,推荐流,商品卡片,goods_card_expose,用户在首页推荐流看到商品卡片时上报曝光,page_name=首页; content_type=goods
+T002,首页,推荐流,商品卡片,goods_card_click,用户点击首页推荐流商品卡片时上报点击,page_name=首页; from_nav=home
+T003,商品详情,底部栏,立即购买按钮,buy_now_click,用户点击立即购买按钮时上报,待确认：from_nav 是否随 tab 动态拼接？
+T004,搜索结果页,筛选区,价格筛选,filter_price_click,用户点击价格筛选时上报,需准备可用筛选数据
